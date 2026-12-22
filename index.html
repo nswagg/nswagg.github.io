@@ -97,25 +97,45 @@
 		md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]
 	">
 		<div class="col-start-1 row-start-1 px-6 md:col-start-2 md:px-0 md:self-center">
-			<h2 class="relative z-10 grid text-4xl font-bold leading-tight md:px-0 md:text-5xl has-[+button:not([hidden])]:cursor-pointer">
+			<h2 class="relative z-10 grid text-4xl font-bold leading-tight md:px-0 md:text-5xl has-[+div_button:not([hidden])]:cursor-pointer">
 				<span id="typewriter-heading-copy" class="col-start-1 row-start-1 md:self-center">
 				<span id="typewriter-start">Helping</span> people <span id="typewriter" aria-hidden="true">build better code</span><span class="sr-only">build better code</span>
 				<span class="block">by focusing on the fun.</span>
 				</span>
 			</h2>
-			<button id="typewriter-toggle" type="button" hidden aria-label="Pause animation"
-				class="group absolute right-6 top-[calc(100svh-8.75rem)] z-10 md:top-auto md:bottom-16
-					size-11 cursor-pointer place-items-center rounded-full [&:not([hidden])]:inline-grid
-					border border-slate-300 bg-slate-100 text-slate-900 hover:bg-slate-200
-					dark:border-zinc-600 dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700
+			<!-- On phones, these controls sit over the bottom of the photo and stay put while the heading types. -->
+			<div class="max-md:absolute max-md:right-6 max-md:top-[calc(100svh-8.75rem)] max-md:z-10
+				max-md:flex max-md:items-center max-md:gap-3">
+				<a href="./docs/Resume-Template.pdf?v=b685eaf2d375" target="_blank" rel="noopener noreferrer" 
+					class="px-4 py-2 md:my-3 max-md:border inline-flex items-center justify-center rounded-sm
 					outline-action
-					motion-safe:transition motion-safe:duration-200 motion-safe:hover:scale-105">
-				<span aria-hidden="true"
-					class="h-3.5 w-2.5 border-x-[3px] border-current group-data-[paused=true]:hidden"></span>
-				<span aria-hidden="true"
-					class="hidden size-0 border-y-[7px] border-l-[10px] border-y-transparent border-l-current
-						group-data-[paused=true]:block"></span>
-			</button>
+					motion-safe:transition motion-safe:duration-200
+					motion-safe:hover:-translate-y-0.5 motion-safe:hover:scale-105
+					border-slate-200 bg-slate-50 hover:border-slate-600
+					dark:border-zinc-700 dark:bg-zinc-800 dark:hover:border-zinc-500">
+					View Resume
+					<!-- https://heroicons.com/micro arrow-top-right-on-square svg paths -->
+					<span class="mx-1">
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="size-4">
+							<path d="M6.22 8.72a.75.75 0 0 0 1.06 1.06l5.22-5.22v1.69a.75.75 0 0 0 1.5 0v-3.5a.75.75 0 0 0-.75-.75h-3.5a.75.75 0 0 0 0 1.5h1.69L6.22 8.72Z" />
+							<path d="M3.5 6.75c0-.69.56-1.25 1.25-1.25H7A.75.75 0 0 0 7 4H4.75A2.75 2.75 0 0 0 2 6.75v4.5A2.75 2.75 0 0 0 4.75 14h4.5A2.75 2.75 0 0 0 12 11.25V9a.75.75 0 0 0-1.5 0v2.25c0 .69-.56 1.25-1.25 1.25h-4.5c-.69 0-1.25-.56-1.25-1.25v-4.5Z" />
+						</svg>
+					</span>
+				</a>
+				<button id="typewriter-toggle" type="button" hidden aria-label="Pause animation"
+					class="group md:absolute md:right-6 md:bottom-16 md:z-10
+						size-11 shrink-0 cursor-pointer place-items-center rounded-full [&:not([hidden])]:inline-grid
+						border border-slate-300 bg-slate-100 text-slate-900 hover:bg-slate-200
+						dark:border-zinc-600 dark:bg-zinc-800 dark:text-zinc-100 dark:hover:bg-zinc-700
+						outline-action
+						motion-safe:transition motion-safe:duration-200 motion-safe:hover:scale-105">
+					<span aria-hidden="true"
+						class="h-3.5 w-2.5 border-x-[3px] border-current group-data-[paused=true]:hidden"></span>
+					<span aria-hidden="true"
+						class="hidden size-0 border-y-[7px] border-l-10 border-y-transparent border-l-current
+							group-data-[paused=true]:block"></span>
+				</button>
+			</div>
 		</div>
 
 		<div class="
@@ -156,25 +176,7 @@
 		<div>
 			<h2 class="text-3xl font-semibold">Hi, I'm Nick Waggoner.</h2>
 			<p class="text-2xl max-w-prose leading-relaxed">I help people explore practical code experiments so they can build better code by focusing on the fun.</p>
-			<div class="">
-				<a href="./docs/Resume-Template.pdf?v=b685eaf2d375" target="_blank" rel="noopener noreferrer" 
-					class="px-4 py-2 my-3 inline-flex items-center justify-center rounded-sm
-					outline-action
-					motion-safe:transition motion-safe:duration-200
-					motion-safe:hover:-translate-y-0.5 motion-safe:hover:scale-105
-					border-slate-200 bg-slate-50 hover:border-slate-600
-					dark:border-zinc-700 dark:bg-zinc-800 dark:hover:border-zinc-500">
-					View Resume Template
-					<!-- https://heroicons.com/micro arrow-top-right-on-square svg paths -->
-					<span class="mx-1">
-						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="size-4">
-							<path d="M6.22 8.72a.75.75 0 0 0 1.06 1.06l5.22-5.22v1.69a.75.75 0 0 0 1.5 0v-3.5a.75.75 0 0 0-.75-.75h-3.5a.75.75 0 0 0 0 1.5h1.69L6.22 8.72Z" />
-							<path d="M3.5 6.75c0-.69.56-1.25 1.25-1.25H7A.75.75 0 0 0 7 4H4.75A2.75 2.75 0 0 0 2 6.75v4.5A2.75 2.75 0 0 0 4.75 14h4.5A2.75 2.75 0 0 0 12 11.25V9a.75.75 0 0 0-1.5 0v2.25c0 .69-.56 1.25-1.25 1.25h-4.5c-.69 0-1.25-.56-1.25-1.25v-4.5Z" />
-						</svg>
-					</span>
-				</a>
-				<a class="animated-underline text-sm" href="./docs/Resume-Template.md" download>Download plain-text starter</a>
-			</div>
+			
 		</div>
 		<!-- Featured video: change the watch link, thumbnail, title, and run time together. -->
 		<a href="https://www.youtube.com/watch?v=U3vLPEzXvpk"
